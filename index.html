@@ -1,0 +1,217 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>SalmerWater</title>
+
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #e3f2fd;
+            margin: 0;
+            padding: 0;
+        }
+
+        header {
+            background-color: #0277bd;
+            padding: 15px;
+            color: white;
+            text-align: center;
+        }
+
+        nav {
+            background-color: #01579b;
+            padding: 10px;
+            text-align: center;
+        }
+
+        nav a {
+            color: white;
+            margin: 0 15px;
+            text-decoration: none;
+            font-weight: bold;
+            cursor: pointer;
+        }
+
+        .contenedor {
+            padding: 20px;
+            text-align: center;
+        }
+
+        /*  AQUÍ ESTÁ EL CAMBIO */
+        .promo-box {
+            border: 3px solid #0277bd;
+            width: 70%;
+            margin: auto;
+            padding: 20px;
+            background: rgba(255,255,255,0.5); /* MÁS TRANSPARENTE */
+            border-radius: 10px;
+        }
+
+        .precio {
+            font-size: 40px;
+            color: #0277bd;
+            font-weight: bold;
+        }
+
+        footer {
+            margin-top: 20px;
+            background-color: #0277bd;
+            color: white;
+            text-align: center;
+            padding: 10px;
+        }
+
+        section {
+            display: none;
+        }
+
+        section.activo {
+            display: block;
+        }
+
+        img {
+            max-width: 300px;
+            margin: 10px;
+        }
+
+        .iconos img {
+            width: 50px;
+            margin: 10px;
+            cursor: pointer;
+        }
+
+        /* EFECTO FOTOS */
+        .galeria img {
+            transition: 0.3s;
+            cursor: pointer;
+        }
+
+        .galeria img:hover {
+            transform: scale(1.05);
+        }
+
+        .galeria img:active {
+            transform: scale(1.2);
+            box-shadow: 0 0 20px #42a5f5;
+        }
+
+    </style>
+
+    <script>
+        function mostrar(seccion) {
+            document.querySelectorAll("section").forEach(s => s.classList.remove("activo"));
+            document.getElementById(seccion).classList.add("activo");
+        }
+    </script>
+</head>
+
+<body>
+
+    <header>
+        <h1>SalmerWater</h1>
+    </header>
+
+    <nav>
+        <a onclick="mostrar('inicio')">Inicio</a>
+        <a onclick="mostrar('quienes')">Quiénes somos</a>
+        <a onclick="mostrar('productos')">Productos</a>
+        <a onclick="mostrar('fotos')">Fotos</a>
+        <a onclick="mostrar('contacto')">Contacto</a>
+    </nav>
+
+    <!-- INICIO -->
+    <section id="inicio" class="activo" 
+    style="background-image: url('https://i.postimg.cc/gXRGPP79/IMG-20260414-WA0013.jpg'); 
+           background-size: cover; 
+           background-position: center; 
+           padding: 60px 20px;">
+
+        <div class="contenedor">
+
+            <img src="https://i.postimg.cc/dD87pC8P/logo.png">
+
+            <div class="promo-box">
+                <h3>Filtro Real SalmerWater</h3>
+                <p class="precio">$80,000</p>
+                <p>Purificadores desde $80,000 pesos</p>
+            </div>
+
+            <div class="iconos">
+
+                <a href="https://www.facebook.com/share/1CMCpNjdet/" target="_blank">
+                    <img src="https://cdn-icons-png.flaticon.com/512/733/733547.png">
+                </a>
+
+                <a href="https://wa.me/527443558466" target="_blank">
+                    <img src="https://cdn-icons-png.flaticon.com/512/733/733585.png">
+                </a>
+
+            </div>
+
+        </div>
+    </section>
+
+    <!-- QUIÉNES SOMOS -->
+    <section id="quienes">
+        <div class="contenedor">
+            <h2>Quiénes somos</h2>
+
+            <p>
+                SalmerWater es una empresa dedicada a ofrecer herramientas, equipos y accesorios 
+                de calidad para purificadoras de agua. Nuestro objetivo es brindar soluciones 
+                confiables para que cada purificadora pueda trabajar de manera eficiente, segura 
+                y con el mejor rendimiento.
+                <br><br>
+                Contamos con una amplia variedad de productos como filtros, mangueras, conexiones, 
+                válvulas, refacciones y equipo especializado para garantizar un funcionamiento 
+                óptimo en cada proceso de purificación.
+                <br><br>
+                Nos caracteriza el compromiso, la responsabilidad y la atención personalizada. 
+                Creemos en la importancia de proporcionar materiales duraderos y accesibles para 
+                apoyar a nuestros clientes en el crecimiento de sus negocios.
+                <br><br>
+                En SalmerWater, trabajamos todos los días para ser tu mejor opción en herramientas 
+                y accesorios para purificadoras. Tu confianza es nuestra prioridad.
+            </p>
+
+            <img src="https://i.postimg.cc/0K9Y60pk/quienes.jpg">
+        </div>
+    </section>
+
+    <!-- PRODUCTOS -->
+    <section id="productos">
+        <div class="contenedor">
+            <h2>Productos</h2>
+
+            <img src="https://i.postimg.cc/nXcKk298/producto1.jpg">
+            <img src="https://i.postimg.cc/vxt97xQr/producto2.jpg">
+            <img src="https://i.postimg.cc/VdzXfgRX/producto3.jpg">
+        </div>
+    </section>
+
+    <!-- FOTOS -->
+    <section id="fotos">
+        <div class="contenedor galeria">
+            <h2>Fotos</h2>
+
+            <img src="https://i.postimg.cc/GTpj7jHp/foto1.jpg">
+            <img src="https://i.postimg.cc/0KNCWCby/foto2.jpg">
+            <img src="https://i.postimg.cc/5yBkt7JQ/IMG-20260414-WA0015.jpg">
+        </div>
+    </section>
+
+    <!-- CONTACTO -->
+    <section id="contacto">
+        <div class="contenedor">
+            <h2>Contacto</h2>
+            <p><strong>Teléfono:</strong> 744 355 8466</p>
+        </div>
+    </section>
+
+    <footer>
+        © 2026 SalmerWater - Todos los derechos reservados.
+    </footer>
+
+</body>
+</html>
